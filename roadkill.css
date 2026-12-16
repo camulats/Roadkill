@@ -3,10 +3,6 @@ body {font-family: Special Elite;}
 .topbar {font-family: Special Elite;}
 .navbar {font-family: Special Elite;}
 
-*{
-  cursor: url('https://cdn.cursors-4u.net/previews/street-sign-winding-road-976a5eb9-32.webp') 34 32, auto !important;
-}
-
 body {
 	background: url('https://i.pinimg.com/1200x/82/c3/05/82c305e0bb11cec6752c78b36caac61f.jpg') center center fixed;
 	position: relative;
@@ -301,6 +297,10 @@ color: #F2B324;
 position: absolute;
 right: 13%;
 z-index: 100; }
+
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/traffic-light-c04d394e-32.webp') 33 32, auto !important;
+}
 		
 @media only screen and (max-width: 1199px) and (min-width: 992px)  {
         .breadcrumb::after {
