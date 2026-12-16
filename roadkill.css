@@ -298,7 +298,7 @@ position: absolute;
 right: 13%;
 z-index: 100; }
 
-{
+*{
   cursor: url('https://cdn.cursors-4u.net/previews/street-sign-winding-road-976a5eb9-32.webp') 34 32, auto !important;
 }
 		
