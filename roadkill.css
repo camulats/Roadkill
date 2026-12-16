@@ -298,11 +298,9 @@ position: absolute;
 right: 13%;
 z-index: 100; }
 
-/* Street Sign Winding Road - https://www.cursors-4u.com/cursor/sym22 */
-* {
+{
   cursor: url('https://cdn.cursors-4u.net/previews/street-sign-winding-road-976a5eb9-32.webp') 34 32, auto !important;
 }
-/* End www.Cursors-4U.com Code */
 		
 @media only screen and (max-width: 1199px) and (min-width: 992px)  {
         .breadcrumb::after {
